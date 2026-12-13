@@ -31,48 +31,62 @@ Repositorio del proyecto de la asignatura **Seguridad Informática** (`UEA-L-UFP
 
 ## Estructura del Proyecto y Plan de Entregas Incrementales
 
-El desarrollo de la práctica se organiza en **4 entregas parciales e incrementales** dentro de `entregas/`, alineadas con los cuatro bloques de la guía, de modo que cada etapa consolida sus propios entregables hasta integrar el proyecto final en la cuarta entrega.
+El desarrollo de la práctica se organiza en **4 entregas parciales, incrementales y acumulativas** dentro de `entregas/`, alineadas con los cuatro bloques de la guía, de modo que cada etapa consolida lo anterior y suma el nuevo bloque hasta integrar el proyecto final en la cuarta entrega. Véase también la guía de metodología en [entregas/README.md](./entregas/README.md).
 
 ```text
 2627-SI-Guerrero-Kenneth/
-├── README.md
+├── .agents/
+│   ├── rules/
+│   │   └── graphify.md                             # Regla activa para consultar la memoria del grafo
+│   └── workflows/
+│       └── graphify.md                             # Flujo /graphify para actualizar el grafo
+├── .gitattributes                                  # Merge driver automático para graph.json
+├── .gitignore                                      # Ignora cachés locales y archivos temporales
+├── README.md                                       # Análisis completo de la guía y mapa general
 ├── guia/
-│   └── Guia_Practicas_01_Seguridad_Informatica.pdf
-└── entregas/
-    ├── entrega-01-fundamentos-y-riesgos/
-    │   ├── README.md
-    │   ├── documento/.gitkeep
-    │   ├── presentacion/.gitkeep
-    │   ├── guion-video/.gitkeep
-    │   └── evidencias/.gitkeep
-    ├── entrega-02-seguridad-web/
-    │   ├── README.md
-    │   ├── documento/.gitkeep
-    │   ├── presentacion/.gitkeep
-    │   ├── guion-video/.gitkeep
-    │   └── evidencias/.gitkeep
-    ├── entrega-03-seguridad-bases-de-datos/
-    │   ├── README.md
-    │   ├── documento/.gitkeep
-    │   ├── presentacion/.gitkeep
-    │   ├── guion-video/.gitkeep
-    │   └── evidencias/.gitkeep
-    └── entrega-04-redes-y-propuesta-final/
-        ├── README.md
-        ├── documento/.gitkeep
-        ├── presentacion/.gitkeep
-        ├── guion-video/.gitkeep
-        └── evidencias/.gitkeep
+│   └── Guia_Practicas_01_Seguridad_Informatica.pdf # Guía oficial UEA
+├── entregas/
+│   ├── README.md                                   # Metodología incremental y acumulativa
+│   ├── entrega-01-fundamentos-y-riesgos/           # Fases 1, 2 y 3 (1.1 - 3.4)
+│   │   ├── README.md
+│   │   ├── documento/.gitkeep
+│   │   ├── presentacion/.gitkeep
+│   │   ├── guion-video/.gitkeep
+│   │   └── evidencias/.gitkeep
+│   ├── entrega-02-seguridad-web/                   # Acumulado + Fase 4 (OWASP / Web)
+│   │   ├── README.md
+│   │   ├── documento/.gitkeep
+│   │   ├── presentacion/.gitkeep
+│   │   ├── guion-video/.gitkeep
+│   │   └── evidencias/.gitkeep
+│   ├── entrega-03-seguridad-bases-de-datos/        # Acumulado + Fase 5 (SGBD / SQLi)
+│   │   ├── README.md
+│   │   ├── documento/.gitkeep
+│   │   ├── presentacion/.gitkeep
+│   │   ├── guion-video/.gitkeep
+│   │   └── evidencias/.gitkeep
+│   └── entrega-04-redes-y-propuesta-final/         # Acumulado + Fases 6, 7, 8 y 9 (Cierre)
+│       ├── README.md
+│       ├── documento/.gitkeep
+│       ├── presentacion/.gitkeep
+│       ├── guion-video/.gitkeep
+│       └── evidencias/.gitkeep
+└── graphify-out/                                   # Memoria persistente y grafo del proyecto
+    ├── GRAPH_REPORT.md                             # Reporte de nodos y relaciones
+    ├── graph.html                                  # Mapa interactivo visual
+    ├── graph.json                                  # Base de conocimiento consultable
+    └── wiki/
+        └── index.md                                # Wiki estructurada por comunidades temáticas
 ```
 
 ### Mapa de Entregas Incrementales
 
-| Entrega | Bloque temático | Secciones de la guía | Estado |
+| Entrega | Bloque temático (incremental y acumulativo) | Secciones de la guía | Estado |
 | :--- | :--- | :--- | :--- |
 | [Entrega 01](./entregas/entrega-01-fundamentos-y-riesgos/README.md) | Fundamentos, activos, estándares y gestión de riesgos | Fases 1, 2 y 3 (`1.1` – `3.4`) | Pendiente |
-| [Entrega 02](./entregas/entrega-02-seguridad-web/README.md) | Seguridad para sistemas web | Fase 4 (`4.1` – `4.7`) | Pendiente |
-| [Entrega 03](./entregas/entrega-03-seguridad-bases-de-datos/README.md) | Seguridad en bases de datos | Fase 5 (`5.1` – `5.6`) | Pendiente |
-| [Entrega 04](./entregas/entrega-04-redes-y-propuesta-final/README.md) | Redes LAN/Wi-Fi, tráfico, propuesta integral y cierre | Fases 6, 7, 8 y 9 (`6.1` – `9.3`) | Pendiente |
+| [Entrega 02](./entregas/entrega-02-seguridad-web/README.md) | Acumulado + Seguridad para sistemas web (OWASP) | Fase 4 (`4.1` – `4.7`) | Pendiente |
+| [Entrega 03](./entregas/entrega-03-seguridad-bases-de-datos/README.md) | Acumulado + Seguridad en bases de datos (SGBD / SQLi) | Fase 5 (`5.1` – `5.6`) | Pendiente |
+| [Entrega 04](./entregas/entrega-04-redes-y-propuesta-final/README.md) | Acumulado + Redes LAN/Wi-Fi, tráfico, propuesta integral y cierre | Fases 6, 7, 8 y 9 (`6.1` – `9.3`) | Pendiente |
 
 ### Convención de Subcarpetas por Entrega
 
