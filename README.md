@@ -8,18 +8,18 @@ Repositorio del proyecto de la asignatura **Seguridad Informática** (`UEA-L-UFP
 
 ## Estado del Proyecto
 
-> **Estado actual:** En preparación — Análisis de la guía, hoja de ruta y estructura incremental de 4 entregas creadas (**ninguna actividad práctica ni contenido técnico generado aún**).
+> **Estado actual:** En desarrollo (**Entrega 01 — Avance parcial en progreso**). Se definió la organización caso de estudio ficticia/académica **KENGOOLD Trends** (matriz simulada en Loja, Ecuador; diseño y comercialización minorista/mayorista de prendas sostenibles con empaques biodegradables; `18` usuarios internos simulados en 5 áreas y canal e-commerce) y se completó toda la base técnica documental de las **Secciones 1, 2 y 3 (`1.1` a `3.4`)** dentro de [`entregas/entrega-01-fundamentos-y-riesgos/evidencias/`](./entregas/entrega-01-fundamentos-y-riesgos/evidencias/).
 >
-> **Bloqueante actual (pendiente de decisión):** **Aún no se ha definido la empresa real o ficticia con la que se va a trabajar.** Este punto corresponde a la actividad `1.1` y es requisito previo indispensable para iniciar el desarrollo técnico, el inventario de activos, los escenarios web/BD y la topología de red.
+> **Pendiente para cerrar la Entrega 01:** Redactar el informe formal en formato UEA (`documento/`), las diapositivas (`presentacion/`), el guion cronometrado (`guion-video/`) y registrar el enlace del video de exposición.
 
 ### Resumen de Progreso por Fase
 
 | Fase | Descripción | Entrega | Estado |
 | :--- | :--- | :--- | :--- |
 | **Fase 0** | Almacenamiento de guía, análisis integral, hoja de ruta y estructura de entregas | — | Completado |
-| **Fase 1** | Caracterización del entorno organizacional y activos de información | [Entrega 01](./entregas/entrega-01-fundamentos-y-riesgos/README.md) | Pendiente (bloqueado por definición de empresa) |
-| **Fase 2** | Análisis de fundamentos, modelos y estándares de seguridad informática | [Entrega 01](./entregas/entrega-01-fundamentos-y-riesgos/README.md) | Pendiente |
-| **Fase 3** | Gestión del riesgo, amenazas y vulnerabilidades | [Entrega 01](./entregas/entrega-01-fundamentos-y-riesgos/README.md) | Pendiente |
+| **Fase 1** | Caracterización del entorno organizacional y activos de información (`1.1` – `1.5`) | [Entrega 01](./entregas/entrega-01-fundamentos-y-riesgos/README.md) | En progreso (`evidencias/` completadas; informe y exposición pendientes) |
+| **Fase 2** | Análisis de fundamentos, modelos y estándares de seguridad informática (`2.1` – `2.4`) | [Entrega 01](./entregas/entrega-01-fundamentos-y-riesgos/README.md) | En progreso (`evidencias/` completadas; informe y exposición pendientes) |
+| **Fase 3** | Gestión del riesgo, amenazas y vulnerabilidades (`3.1` – `3.4`) | [Entrega 01](./entregas/entrega-01-fundamentos-y-riesgos/README.md) | En progreso (`evidencias/` completadas; informe y exposición pendientes) |
 | **Fase 4** | Seguridad para sistemas web | [Entrega 02](./entregas/entrega-02-seguridad-web/README.md) | Pendiente |
 | **Fase 5** | Seguridad en bases de datos | [Entrega 03](./entregas/entrega-03-seguridad-bases-de-datos/README.md) | Pendiente |
 | **Fase 6** | Seguridad en redes LAN e inalámbricas | [Entrega 04](./entregas/entrega-04-redes-y-propuesta-final/README.md) | Pendiente |
@@ -52,7 +52,13 @@ El desarrollo de la práctica se organiza en **4 entregas parciales, incremental
 │   │   ├── documento/.gitkeep
 │   │   ├── presentacion/.gitkeep
 │   │   ├── guion-video/.gitkeep
-│   │   └── evidencias/.gitkeep
+│   │   └── evidencias/
+│   │       ├── 01_contexto_organizacional_kengoold_trends.md
+│   │       ├── 02_inventario_y_clasificacion_activos_cid.md
+│   │       ├── 03_diagrama_general_entorno_inicial.md
+│   │       ├── diagrama_entorno_inicial_kengoold_trends.drawio
+│   │       ├── 04_tablas_controles_y_matriz_riesgos.md
+│   │       └── 05_registro_procedencia_datos.md
 │   ├── entrega-02-seguridad-web/                   # Acumulado + Fase 4 (OWASP / Web)
 │   │   ├── README.md
 │   │   ├── documento/.gitkeep
@@ -83,7 +89,7 @@ El desarrollo de la práctica se organiza en **4 entregas parciales, incremental
 
 | Entrega | Bloque temático (incremental y acumulativo) | Secciones de la guía | Estado |
 | :--- | :--- | :--- | :--- |
-| [Entrega 01](./entregas/entrega-01-fundamentos-y-riesgos/README.md) | Fundamentos, activos, estándares y gestión de riesgos | Fases 1, 2 y 3 (`1.1` – `3.4`) | Pendiente |
+| [Entrega 01](./entregas/entrega-01-fundamentos-y-riesgos/README.md) | Fundamentos, activos, estándares y gestión de riesgos | Fases 1, 2 y 3 (`1.1` – `3.4`) | En progreso (`evidencias/` listas; informe y exposición pendientes) |
 | [Entrega 02](./entregas/entrega-02-seguridad-web/README.md) | Acumulado + Seguridad para sistemas web (OWASP) | Fase 4 (`4.1` – `4.7`) | Pendiente |
 | [Entrega 03](./entregas/entrega-03-seguridad-bases-de-datos/README.md) | Acumulado + Seguridad en bases de datos (SGBD / SQLi) | Fase 5 (`5.1` – `5.6`) | Pendiente |
 | [Entrega 04](./entregas/entrega-04-redes-y-propuesta-final/README.md) | Acumulado + Redes LAN/Wi-Fi, tráfico, propuesta integral y cierre | Fases 6, 7, 8 y 9 (`6.1` – `9.3`) | Pendiente |
@@ -136,8 +142,8 @@ Desarrollar la Guía de Prácticas #01 tributando al aprendizaje integral de la 
 ## Hoja de Ruta Completa (Fases 1 a 9)
 
 ### Fase 1: Caracterización del entorno organizacional y activos de información
-- [ ] **1.1. Seleccionar un entorno organizacional ficticio o realista** (por ejemplo: institución educativa, empresa comercial, entidad pública, clínica, cooperativa, oficina administrativa, campus académico o pequeña empresa tecnológica). *(Pendiente de definición)*
-- [ ] **1.2. Describir el contexto general de la organización**, considerando los 8 aspectos requeridos:
+- [x] **1.1. Seleccionar un entorno organizacional ficticio o realista** → **KENGOOLD Trends** (caso ficticio/académico en Loja, Ecuador).
+- [x] **1.2. Describir el contexto general de la organización** ([`01_contexto_organizacional_kengoold_trends.md`](./entregas/entrega-01-fundamentos-y-riesgos/evidencias/01_contexto_organizacional_kengoold_trends.md)), considerando los 8 aspectos requeridos:
   - Nombre ficticio de la organización.
   - Actividad principal.
   - Número aproximado de usuarios.
@@ -146,7 +152,7 @@ Desarrollar la Guía de Prácticas #01 tributando al aprendizaje integral de la 
   - Sistemas de información principales.
   - Conectividad interna y externa.
   - Necesidades de protección de la información.
-- [ ] **1.3. Identificar los principales activos de información**:
+- [x] **1.3. Identificar los principales activos de información** (`ACT-01` a `ACT-15` en [`02_inventario_y_clasificacion_activos_cid.md`](./entregas/entrega-01-fundamentos-y-riesgos/evidencias/02_inventario_y_clasificacion_activos_cid.md)):
   - Equipos informáticos.
   - Servidores.
   - Bases de datos.
@@ -156,11 +162,11 @@ Desarrollar la Guía de Prácticas #01 tributando al aprendizaje integral de la 
   - Redes LAN e inalámbricas.
   - Dispositivos móviles.
   - Servicios en la nube (si aplica).
-- [ ] **1.4. Clasificar los activos según su importancia** para la organización, considerando criterios de **confidencialidad, integridad y disponibilidad**.
-- [ ] **1.5. Elaborar un diagrama general del entorno tecnológico** (Draw.io, Lucidchart, Visio, PowerPoint, Canva o similares) que incluya usuarios, áreas, red LAN, red inalámbrica, servidores, base de datos, aplicación web, conexión a internet y elementos de seguridad existentes o propuestos.
+- [x] **1.4. Clasificar los activos según su importancia** para la organización, considerando criterios de **confidencialidad, integridad y disponibilidad** ([`02_inventario_y_clasificacion_activos_cid.md`](./entregas/entrega-01-fundamentos-y-riesgos/evidencias/02_inventario_y_clasificacion_activos_cid.md)).
+- [x] **1.5. Elaborar un diagrama general del entorno tecnológico** en Mermaid y Draw.io ([`03_diagrama_general_entorno_inicial.md`](./entregas/entrega-01-fundamentos-y-riesgos/evidencias/03_diagrama_general_entorno_inicial.md) y [`diagrama_entorno_inicial_kengoold_trends.drawio`](./entregas/entrega-01-fundamentos-y-riesgos/evidencias/diagrama_entorno_inicial_kengoold_trends.drawio)).
 
 ### Fase 2: Análisis de fundamentos, modelos y estándares de seguridad informática
-- [ ] **2.1. Describir los conceptos básicos de seguridad informática** aplicados al escenario seleccionado:
+- [x] **2.1. Describir los conceptos básicos de seguridad informática** aplicados al escenario seleccionado ([`04_tablas_controles_y_matriz_riesgos.md`](./entregas/entrega-01-fundamentos-y-riesgos/evidencias/04_tablas_controles_y_matriz_riesgos.md)):
   - Confidencialidad.
   - Integridad.
   - Disponibilidad.
@@ -169,13 +175,13 @@ Desarrollar la Guía de Prácticas #01 tributando al aprendizaje integral de la 
   - Trazabilidad.
   - No repudio.
   - Continuidad de servicios.
-- [ ] **2.2. Relacionar el escenario organizacional con modelos o estándares de seguridad**:
+- [x] **2.2. Relacionar el escenario organizacional con modelos o estándares de seguridad** ([`04_tablas_controles_y_matriz_riesgos.md`](./entregas/entrega-01-fundamentos-y-riesgos/evidencias/04_tablas_controles_y_matriz_riesgos.md)):
   - ISO/IEC 27001.
   - ISO/IEC 27002.
   - Marco de Ciberseguridad NIST (NIST CSF).
   - Buenas prácticas de gestión de riesgos.
   - Políticas internas de seguridad.
-- [ ] **2.3. Identificar medidas de seguridad física y lógica** aplicables al caso:
+- [x] **2.3. Identificar medidas de seguridad física y lógica** aplicables al caso ([`04_tablas_controles_y_matriz_riesgos.md`](./entregas/entrega-01-fundamentos-y-riesgos/evidencias/04_tablas_controles_y_matriz_riesgos.md)):
   - Control de acceso físico.
   - Protección de equipos.
   - Copias de seguridad.
@@ -186,10 +192,10 @@ Desarrollar la Guía de Prácticas #01 tributando al aprendizaje integral de la 
   - Registro de eventos.
   - Segmentación de red.
   - Cifrado de información.
-- [ ] **2.4. Elaborar una tabla resumen** que relacione: *Activo*, *Amenaza*, *Vulnerabilidad*, *Impacto* y *Control de seguridad recomendado*.
+- [x] **2.4. Elaborar una tabla resumen** que relacione: *Activo*, *Amenaza*, *Vulnerabilidad*, *Impacto* y *Control de seguridad recomendado* ([`04_tablas_controles_y_matriz_riesgos.md`](./entregas/entrega-01-fundamentos-y-riesgos/evidencias/04_tablas_controles_y_matriz_riesgos.md)).
 
 ### Fase 3: Gestión del riesgo, amenazas y vulnerabilidades
-- [ ] **3.1. Identificar amenazas internas y externas** que podrían afectar el entorno organizacional:
+- [x] **3.1. Identificar amenazas internas y externas** que podrían afectar el entorno organizacional ([`04_tablas_controles_y_matriz_riesgos.md`](./entregas/entrega-01-fundamentos-y-riesgos/evidencias/04_tablas_controles_y_matriz_riesgos.md)):
   - Malware.
   - Phishing.
   - Accesos no autorizados.
@@ -201,7 +207,7 @@ Desarrollar la Guía de Prácticas #01 tributando al aprendizaje integral de la 
   - Ataques a servicios web.
   - Ataques a bases de datos.
   - Interceptación en redes inalámbricas.
-- [ ] **3.2. Caracterizar el perfil de posibles atacantes**:
+- [x] **3.2. Caracterizar el perfil de posibles atacantes** ([`04_tablas_controles_y_matriz_riesgos.md`](./entregas/entrega-01-fundamentos-y-riesgos/evidencias/04_tablas_controles_y_matriz_riesgos.md)):
   - Usuario interno negligente.
   - Usuario interno malintencionado.
   - Atacante externo.
@@ -209,7 +215,7 @@ Desarrollar la Guía de Prácticas #01 tributando al aprendizaje integral de la 
   - Bot automatizado.
   - Competidor desleal.
   - Actor oportunista.
-- [ ] **3.3. Elaborar una matriz básica de riesgos** que incluya:
+- [x] **3.3. Elaborar una matriz básica de riesgos** (`R-01` a `R-15` en escala 5×5 + mapa de calor en [`04_tablas_controles_y_matriz_riesgos.md`](./entregas/entrega-01-fundamentos-y-riesgos/evidencias/04_tablas_controles_y_matriz_riesgos.md)) que incluya:
   - Activo afectado.
   - Amenaza.
   - Vulnerabilidad.
@@ -217,7 +223,7 @@ Desarrollar la Guía de Prácticas #01 tributando al aprendizaje integral de la 
   - Impacto.
   - Nivel de riesgo.
   - Medida de tratamiento recomendada.
-- [ ] **3.4. Priorizar los riesgos identificados**, justificando cuáles requieren atención inmediata y cuáles pueden gestionarse mediante controles preventivos, correctivos o de monitoreo.
+- [x] **3.4. Priorizar los riesgos identificados**, justificando cuáles requieren atención inmediata y cuáles pueden gestionarse mediante controles preventivos, correctivos o de monitoreo ([`04_tablas_controles_y_matriz_riesgos.md`](./entregas/entrega-01-fundamentos-y-riesgos/evidencias/04_tablas_controles_y_matriz_riesgos.md)).
 
 ### Fase 4: Seguridad para sistemas web
 - [ ] **4.1. Definir un escenario de aplicación web** relacionado con la organización seleccionada (portal institucional, sistema de matrículas, tienda en línea, sistema de citas, intranet, panel administrativo, API de servicios o sistema de consulta de información).
@@ -441,7 +447,7 @@ El informe final deberá seguir estrictamente el **Formato de la UEA para el Com
 
 ## Próximo Paso Inmediato
 
-Para desbloquear la **Fase 1** y comenzar a trabajar en el repositorio, se debe definir primero la organización caso de estudio indicando:
-1. Si será una **organización real** (con autorización/fuente primaria) o **ficticia** (escenario simulado).
-2. Nombre, sector/actividad principal y tamaño aproximado (usuarios y departamentos).
-3. Alcance inicial de su sistema web, base de datos y topología de red LAN/Wi-Fi.
+Completar los materiales finales de presentación de la **Entrega 01** tomando como fuente las evidencias ya consolidadas en [`entregas/entrega-01-fundamentos-y-riesgos/evidencias/`](./entregas/entrega-01-fundamentos-y-riesgos/evidencias/):
+1. Redactar y exportar el **Informe de Avance 01** en formato oficial UEA (`documento/`).
+2. Elaborar las **diapositivas de exposición** (`presentacion/`) y el **guion cronometrado** (`guion-video/`).
+3. Grabar el **video explicativo** y registrar su enlace con permisos de visualización habilitados en el `README.md` de la Entrega 01.

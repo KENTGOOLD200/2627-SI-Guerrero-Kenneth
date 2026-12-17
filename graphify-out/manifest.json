@@ -1,15 +1,15 @@
 {
   "README.md": {
-    "mtime": 1797144516.3474703,
-    "seen": 1797144567.493522,
-    "ast_hash": "b3bc9af976e1ea1bab637d5334745629",
-    "semantic_hash": "b3bc9af976e1ea1bab637d5334745629"
+    "mtime": 1797486044.643093,
+    "seen": 1797486193.4723701,
+    "ast_hash": "2c608302a6405fa602784db947fdb0d4",
+    "semantic_hash": "2c608302a6405fa602784db947fdb0d4"
   },
   "entregas/entrega-01-fundamentos-y-riesgos/README.md": {
-    "mtime": 1797141963.6921923,
-    "seen": 1797143820.2558944,
-    "ast_hash": "8a96d5403fd465153b9c6497eef8a89f",
-    "semantic_hash": "8a96d5403fd465153b9c6497eef8a89f"
+    "mtime": 1797486045.2316813,
+    "seen": 1797486193.4723837,
+    "ast_hash": "a38b413af4c64e1f2c2e7274b71bdf3c",
+    "semantic_hash": "a38b413af4c64e1f2c2e7274b71bdf3c"
   },
   "entregas/entrega-02-seguridad-web/README.md": {
     "mtime": 1797141964.4366157,
@@ -36,9 +36,39 @@
     "semantic_hash": "081ae94609386aaec2832a2e6e002f77"
   },
   "entregas/README.md": {
-    "mtime": 1797144515.813668,
-    "seen": 1797144567.4935343,
-    "ast_hash": "22e6bd2967cf180430a87f5c3e324d43",
-    "semantic_hash": "22e6bd2967cf180430a87f5c3e324d43"
+    "mtime": 1797486045.9007378,
+    "seen": 1797486193.4723792,
+    "ast_hash": "51b3d29cca6a3766f50a6ff85e55a1cb",
+    "semantic_hash": "51b3d29cca6a3766f50a6ff85e55a1cb"
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/01_contexto_organizacional_kengoold_trends.md": {
+    "mtime": 1797485970.9882002,
+    "seen": 1797486193.4723868,
+    "ast_hash": "0b8f86ef0061da7cc9aabc3fcef7593c",
+    "semantic_hash": "0b8f86ef0061da7cc9aabc3fcef7593c"
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/02_inventario_y_clasificacion_activos_cid.md": {
+    "mtime": 1797485971.6661932,
+    "seen": 1797486193.4723897,
+    "ast_hash": "c082c8aa740b07b07b2b36e81a267d37",
+    "semantic_hash": "c082c8aa740b07b07b2b36e81a267d37"
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/03_diagrama_general_entorno_inicial.md": {
+    "mtime": 1797475478.2326612,
+    "seen": 1797486193.4723918,
+    "ast_hash": "d980228c4dee523f8c1d43ee4f1a97d0",
+    "semantic_hash": "d980228c4dee523f8c1d43ee4f1a97d0"
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/04_tablas_controles_y_matriz_riesgos.md": {
+    "mtime": 1797485113.0634217,
+    "seen": 1797486193.4723938,
+    "ast_hash": "442686584a3d166a735221f8f1cf3e83",
+    "semantic_hash": "442686584a3d166a735221f8f1cf3e83"
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/05_registro_procedencia_datos.md": {
+    "mtime": 1797485972.450827,
+    "seen": 1797486193.4723961,
+    "ast_hash": "cbebccbb46eedf96066d1ccb7e728b1e",
+    "semantic_hash": "cbebccbb46eedf96066d1ccb7e728b1e"
   }
 }

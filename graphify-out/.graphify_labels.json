@@ -1,10 +1,15 @@
 {
-  "0": "Estándares y Metodología Incremental",
-  "1": "Propuesta Integral y Hoja de Ruta",
-  "2": "Estructura del Proyecto y Formato UEA",
-  "3": "Seguridad Web y Alcance Ético",
-  "4": "Entrega 01: Activos y Riesgos",
-  "5": "Bloques Incrementales de Entregas",
-  "6": "Entrega 03: Seguridad en Bases de Datos",
-  "7": "Entrega 04: Redes LAN/Wi-Fi y Tráfico"
+  "0": "Entrega 04: Redes LAN/Wi-Fi y Tráfico",
+  "1": "Caso KENGOOLD Trends y Bloques",
+  "2": "Estándares ISO/NIST/CIS y Metodología",
+  "3": "Entregas 02 y 03: Web y Bases de Datos",
+  "4": "Estructura General y Hoja de Ruta",
+  "5": "Sección 1.2: Contexto Organizacional",
+  "6": "Sección 3: Riesgos y Matriz 5×5",
+  "7": "Sección 2: Fundamentos y Controles",
+  "8": "Secciones 1.3–1.4: Activos y CID",
+  "9": "Referencias Cruzadas de Evidencias",
+  "10": "Índice y Alcance de Entrega 01",
+  "11": "Procedencia y Trazabilidad de Datos",
+  "12": "Sección 1.5: Diagrama Inicial y Brechas"
 }
