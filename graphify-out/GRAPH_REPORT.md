@@ -27,11 +27,11 @@
 1. `Guía de Prácticas #01 (UEA-L-UFPTI-015)` - 19 edges
 2. `Guion Cronometrado de Exposición — Entrega 01 (KENGOOLD Trends)` - 13 edges
 3. `Bloque 1: Fundamentos, Activos y Riesgos (Fases 1-3)` - 11 edges
-4. `Inventario de 15 activos (ACT-01 a ACT-15) en 9 categorías CID` - 10 edges
-5. `Hoja de Ruta Completa (Fases 1 a 9)` - 10 edges
-6. `Desarrollo Detallado de la Sección 1.2` - 9 edges
-7. `Matriz de riesgos 5×5 (R-01 a R-15: 3 Críticos, 6 Altos, 5 Moderados, 1 Bajo) y mapa de calor` - 9 edges
-8. `2627-SI-Guerrero-Kenneth` - 9 edges
+4. `Hoja de Ruta Completa (Fases 1 a 9)` - 10 edges
+5. `Inventario de 15 activos (ACT-01 a ACT-15) en 9 categorías CID` - 10 edges
+6. `2627-SI-Guerrero-Kenneth` - 9 edges
+7. `Desarrollo Detallado de la Sección 1.2` - 9 edges
+8. `Matriz de riesgos 5×5 (R-01 a R-15: 3 Críticos, 6 Altos, 5 Moderados, 1 Bajo) y mapa de calor` - 9 edges
 9. `Informe oficial UEA Entrega 01 (INFORME_AVANCE_01_UEA_KENNETHGUERRERO.pdf — 7 págs., APA 7)` - 9 edges
 10. `KENGOOLD Trends (PYME textil sostenible y e-commerce — Loja, ficticia)` - 7 edges
 
@@ -48,8 +48,8 @@
   guia/Guia_Practicas_01_Seguridad_Informatica.pdf → entregas/entrega-01-fundamentos-y-riesgos/evidencias/02_inventario_y_clasificacion_activos_cid.md
 
 ## Hyperedges (group relationships)
-- **Capas de defensa en profundidad (Organización, Web, BD, LAN/Wi-Fi)** — guia_guia_practicas_01_seguridad_informatica_iso_iec_27001_27002, guia_guia_practicas_01_seguridad_informatica_owasp_seguridad_web, guia_guia_practicas_01_seguridad_informatica_control_acceso_y_sqli_bd, guia_guia_practicas_01_seguridad_informatica_seguridad_lan_vlan_acl, guia_guia_practicas_01_seguridad_informatica_seguridad_wifi_wpa2_wpa3 [INFERRED 0.85]
 - **Cadena documental completa de Entrega 01 (Evidencias 01–05 + Diagrama JPG + Informe UEA + Presentación + Guion)** — ev01_kengoold_trends_organizacion, ev02_inventario_15_activos_cid, ev03_diagrama_entorno_inicial, assets_diagrama_entorno_inicial_jpg, ev04_matriz_riesgos_5x5_15_riesgos, ev05_registro_procedencia_etiquetas, e1_informe_avance_01_pdf, e1_presentacion_avance_01_pdf, e1_guion_video_entrega_01 [EXTRACTED 1.00]
+- **Capas de defensa en profundidad (Organización, Web, BD, LAN/Wi-Fi)** — guia_guia_practicas_01_seguridad_informatica_iso_iec_27001_27002, guia_guia_practicas_01_seguridad_informatica_owasp_seguridad_web, guia_guia_practicas_01_seguridad_informatica_control_acceso_y_sqli_bd, guia_guia_practicas_01_seguridad_informatica_seguridad_lan_vlan_acl, guia_guia_practicas_01_seguridad_informatica_seguridad_wifi_wpa2_wpa3 [INFERRED 0.85]
 
 ## Communities (13 total, 1 thin omitted)
 
