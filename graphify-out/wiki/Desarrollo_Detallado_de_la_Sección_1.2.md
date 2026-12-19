@@ -2,7 +2,7 @@
 
 > God node · 9 connections · `entregas/entrega-01-fundamentos-y-riesgos/evidencias/01_contexto_organizacional_kengoold_trends.md`
 
-**Community:** [Contexto Organizacional KENGOOLD Trends](Contexto_Organizacional_KENGOOLD_Trends.md)
+**Community:** [1. Nombre ficticio y](1._Nombre_ficticio_y.md)
 
 ## Connections by Relation
 

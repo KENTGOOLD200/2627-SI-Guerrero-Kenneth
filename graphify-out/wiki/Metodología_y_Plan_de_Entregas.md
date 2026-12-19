@@ -1,54 +1,34 @@
 # Metodología y Plan de Entregas
 
-> 14 nodes
+> 7 nodes
 
 ## Key Concepts
 
-- **README.md** (10 connections) — `README.md`
-- **entrega-01-fundamentos-y-riesgos/README.md** (9 connections) — `entregas/entrega-01-fundamentos-y-riesgos/README.md`
-- **01_contexto_organizacional_kengoold_trends.md** (7 connections) — `entregas/entrega-01-fundamentos-y-riesgos/evidencias/01_contexto_organizacional_kengoold_trends.md`
-- **02_inventario_y_clasificacion_activos_cid.md** (7 connections) — `entregas/entrega-01-fundamentos-y-riesgos/evidencias/02_inventario_y_clasificacion_activos_cid.md`
-- **03_diagrama_general_entorno_inicial.md** (7 connections) — `entregas/entrega-01-fundamentos-y-riesgos/evidencias/03_diagrama_general_entorno_inicial.md`
-- **04_tablas_controles_y_matriz_riesgos.md** (7 connections) — `entregas/entrega-01-fundamentos-y-riesgos/evidencias/04_tablas_controles_y_matriz_riesgos.md`
-- **entregas/README.md** (7 connections) — `entregas/README.md`
-- **05_registro_procedencia_datos.md** (6 connections) — `entregas/entrega-01-fundamentos-y-riesgos/evidencias/05_registro_procedencia_datos.md`
-- **entrega-02-seguridad-web/README.md** (4 connections) — `entregas/entrega-02-seguridad-web/README.md`
-- **entrega-03-seguridad-bases-de-datos/README.md** (4 connections) — `entregas/entrega-03-seguridad-bases-de-datos/README.md`
-- **entrega-04-redes-y-propuesta-final/README.md** (4 connections) — `entregas/entrega-04-redes-y-propuesta-final/README.md`
-- **Entregas Parciales e Incrementales** (3 connections) — `entregas/README.md`
-- **Estructura Estándar por Entrega** (1 connections) — `entregas/README.md`
-- **Metodología Incremental y Acumulativa** (1 connections) — `entregas/README.md`
+- **Bloque 4: Redes LAN/Wi-Fi, Tráfico y Propuesta Final (Fases 6-9)** (6 connections) — `entregas/entrega-04-redes-y-propuesta-final/README.md`
+- **Metodología incremental y acumulativa (entregas/README.md)** (5 connections) — `entregas/README.md`
+- **Plan incremental y acumulativo de 4 entregas (entregas/)** (5 connections) — `README.md`
+- **Bloque 2: Seguridad en Sistemas Web (Fase 4)** (4 connections) — `entregas/entrega-02-seguridad-web/README.md`
+- **Bloque 3: Seguridad en Bases de Datos (Fase 5)** (4 connections) — `entregas/entrega-03-seguridad-bases-de-datos/README.md`
+- **Núcleo crítico digital (ACT-01 BD, ACT-02 E-Commerce, ACT-03 Auth, ACT-04/05 Datos, ACT-06 VPS, ACT-07 Pasarela)** (3 connections) — `entregas/entrega-01-fundamentos-y-riesgos/evidencias/02_inventario_y_clasificacion_activos_cid.md`
+- **Infraestructura local (ACT-08 Servidor local, ACT-09 Diseños, ACT-10 Nube, ACT-11 LAN, ACT-12 Wi-Fi, ACT-13/14/15 Endpoints)** (2 connections) — `entregas/entrega-01-fundamentos-y-riesgos/evidencias/02_inventario_y_clasificacion_activos_cid.md`
 
 ## Relationships
 
-- [Fundamentos, Estándares ISO/NIST/CIS y Controles](Fundamentos,_Estándares_ISO-NIST-CIS_y_Controles.md) (6 shared connections)
-- [Entrega 03: Seguridad en Bases de Datos](Entrega_03-_Seguridad_en_Bases_de_Datos.md) (2 shared connections)
-- [Contexto Organizacional KENGOOLD Trends](Contexto_Organizacional_KENGOOLD_Trends.md) (1 shared connections)
-- [Inventario y Clasificación CID de Activos](Inventario_y_Clasificación_CID_de_Activos.md) (1 shared connections)
-- [Correspondencia entre Componentes del](Correspondencia_entre_Componentes_del.md) (1 shared connections)
-- [1.1. Aplicación de los](1.1._Aplicación_de_los.md) (1 shared connections)
-- [Procedencia y Trazabilidad de Datos](Procedencia_y_Trazabilidad_de_Datos.md) (1 shared connections)
-- [Entrega 01: Fundamentos y](Entrega_01-_Fundamentos_y.md) (1 shared connections)
-- [Estructura General y Hoja de Ruta](Estructura_General_y_Hoja_de_Ruta.md) (1 shared connections)
+- [Entregables Finales Entrega 01 (Informe, Presentación y Guion)](Entregables_Finales_Entrega_01_Informe,_Presentación_y_Guion.md) (5 shared connections)
 
 ## Source Files
 
 - `README.md`
 - `entregas/README.md`
-- `entregas/entrega-01-fundamentos-y-riesgos/README.md`
-- `entregas/entrega-01-fundamentos-y-riesgos/evidencias/01_contexto_organizacional_kengoold_trends.md`
 - `entregas/entrega-01-fundamentos-y-riesgos/evidencias/02_inventario_y_clasificacion_activos_cid.md`
-- `entregas/entrega-01-fundamentos-y-riesgos/evidencias/03_diagrama_general_entorno_inicial.md`
-- `entregas/entrega-01-fundamentos-y-riesgos/evidencias/04_tablas_controles_y_matriz_riesgos.md`
-- `entregas/entrega-01-fundamentos-y-riesgos/evidencias/05_registro_procedencia_datos.md`
 - `entregas/entrega-02-seguridad-web/README.md`
 - `entregas/entrega-03-seguridad-bases-de-datos/README.md`
 - `entregas/entrega-04-redes-y-propuesta-final/README.md`
 
 ## Audit Trail
 
-- EXTRACTED: 46 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 11 (65%)
+- INFERRED: 6 (35%)
 - AMBIGUOUS: 0 (0%)
 
 ---

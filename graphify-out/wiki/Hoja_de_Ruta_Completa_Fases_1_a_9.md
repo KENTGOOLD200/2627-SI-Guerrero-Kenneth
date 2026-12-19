@@ -2,7 +2,7 @@
 
 > God node · 10 connections · `README.md`
 
-**Community:** [Fundamentos, Estándares ISO/NIST/CIS y Controles](Fundamentos,_Estándares_ISO-NIST-CIS_y_Controles.md)
+**Community:** [Entrega 04: Redes LAN/Wi-Fi y Tráfico](Entrega_04-_Redes_LAN-Wi-Fi_y_Tráfico.md)
 
 ## Connections by Relation
 

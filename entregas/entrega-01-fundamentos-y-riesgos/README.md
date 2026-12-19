@@ -1,8 +1,27 @@
 # Entrega 01: Fundamentos y Gestión de Riesgos
 
-> **Estado:** En progreso (Avance 1 parcial) — **Secciones 1, 2 y 3 (`1.1` a `3.4`) completadas en [`evidencias/`](./evidencias/)** para la organización ficticia/académica **KENGOOLD Trends** (matriz simulada en Loja, Ecuador). Quedan pendientes el informe formal en [`documento/`](./documento/), las diapositivas en [`presentacion/`](./presentacion/), el guion cronometrado en [`guion-video/`](./guion-video/) y el enlace del video.
+> **Estado:** **Completado** (Entrega 01 — Primer Avance: Secciones 1, 2 y 3 · **20 de diciembre de 2026**) — Caso ficticio/académico **KENGOOLD Trends** (matriz simulada en Loja, Ecuador). Equipo: **Kenneth Rafael Guerrero Rojas**, **David Leonel Suarez Suarez** y **Michael José Bagui Muñoz**. Se integraron el informe oficial UEA en [`documento/`](./documento/), las 12 diapositivas en [`presentacion/`](./presentacion/), el guion cronometrado de 6 minutos en [`guion-video/`](./guion-video/), las 5 evidencias técnicas en [`evidencias/`](./evidencias/), el diagrama gráfico en [`assets/`](../../assets/diagrama_entorno_inicial_kengoold_trends.jpg) y el enlace institucional al video de exposición.
 >
 > **Referencias:** [README principal](../../README.md) · [Metodología de entregas](../README.md) · [Guía de Prácticas #01 (PDF)](../../guia/Guia_Practicas_01_Seguridad_Informatica.pdf)
+
+---
+
+## Índice General de Materiales Entregables
+
+| Material | Archivo | Descripción | Estado |
+| :--- | :--- | :--- | :---: |
+| **Informe UEA** | [`documento/INFORME_AVANCE_01_UEA_KENNETHGUERRERO.pdf`](./documento/INFORME_AVANCE_01_UEA_KENNETHGUERRERO.pdf) | Informe formal en formato UEA (7 páginas): introducción, fundamentación teórica, antecedentes, justificación, procedimiento, resultados, conclusiones, bibliografía APA 7 y anexos. | Completado |
+| **Presentación** | [`presentacion/Seguridad Informática — KENGOOLD Trends (Avance 01 - Kenneth Guerrero).pdf`](./presentacion/Seguridad%20Inform%C3%A1tica%20%E2%80%94%20KENGOOLD%20Trends%20%28Avance%2001%20-%20Kenneth%20Guerrero%29.pdf) | Diapositivas ejecutivas del Avance 1 (**12 diapositivas**). | Completado |
+| **Guion de exposición** | [`guion-video/guion_video_entrega_01.md`](./guion-video/guion_video_entrega_01.md) | Guion cronometrado completo (`0:00 – 6:00`, 12 diapositivas). | Completado |
+| **Diagrama inicial** | [`assets/diagrama_entorno_inicial_kengoold_trends.jpg`](../../assets/diagrama_entorno_inicial_kengoold_trends.jpg) | Diagrama gráfico del entorno tecnológico inicial (Sección 1.5, modelo académico). | Completado |
+
+---
+
+## Video de Exposición (5 a 7 minutos)
+
+- **Carpeta institucional con permiso de visualización para el docente (OneDrive UEA):** [Carpeta de Exposición — Avance 01 (OneDrive Institucional UEA)](https://ueaeduec-my.sharepoint.com/:f:/r/personal/kr_guerreror_uea_edu_ec/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fkr%5Fguerreror%5Fuea%5Fedu%5Fec%2FDocuments%2FSEGURIDAD%2DINFORM%C3%81TICA%2FAvance1%5FExposici%C3%B3n&share=cgrModjTmIBLRYos%5FpLYpFDwEgUDCV1R%2DwxDXwkrvSD%5Fycd%2DfA)
+
+> *Nota:* El video se comparte mediante OneDrive institucional UEA con acceso de visualización para el docente, sin hacerlo público ni subir archivos `.mp4` al repositorio de GitHub.
 
 ---
 
@@ -48,6 +67,6 @@ Esta primera entrega parcial e incremental abarca las **Fases 1, 2 y 3** de la G
 | Subcarpeta | Propósito y contenido | Estado actual |
 | :--- | :--- | :---: |
 | [`evidencias/`](./evidencias/) | Contexto organizacional, inventario CID, diagrama general (imagen en `assets/`), tablas de controles, matriz de riesgos 5×5 y registro de procedencia. | Completado (5 archivos) |
-| [`documento/`](./documento/) | Informe de avance en formato oficial UEA (con citas $\le 5$ años en formato APA 7ma. ed.). | Pendiente |
-| [`presentacion/`](./presentacion/) | Diapositivas de apoyo para exponer el escenario, activos, estándares y matriz de riesgos priorizada. | Pendiente |
-| [`guion-video/`](./guion-video/) | Guion cronometrado para grabar la exposición en video (5 a 7 minutos) y enlace de acceso para el docente. | Pendiente |
+| [`documento/`](./documento/) | Informe oficial UEA: [`INFORME_AVANCE_01_UEA_KENNETHGUERRERO.pdf`](./documento/INFORME_AVANCE_01_UEA_KENNETHGUERRERO.pdf) (7 págs., citas $\le 5$ años en formato APA 7ma. ed.). | Completado |
+| [`presentacion/`](./presentacion/) | Diapositivas de apoyo: [`Seguridad Informática — KENGOOLD Trends (Avance 01 - Kenneth Guerrero).pdf`](./presentacion/Seguridad%20Inform%C3%A1tica%20%E2%80%94%20KENGOOLD%20Trends%20%28Avance%2001%20-%20Kenneth%20Guerrero%29.pdf) (12 diapositivas). | Completado |
+| [`guion-video/`](./guion-video/) | Guion cronometrado (`0:00 – 6:00`, 12 diapositivas): [`guion_video_entrega_01.md`](./guion-video/guion_video_entrega_01.md). Enlace de exposición registrado arriba en este `README.md`. | Completado |

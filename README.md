@@ -8,18 +8,18 @@ Repositorio del proyecto de la asignatura **Seguridad Informática** (`UEA-L-UFP
 
 ## Estado del Proyecto
 
-> **Estado actual:** En desarrollo (**Entrega 01 — Avance parcial en progreso**). Se definió la organización caso de estudio ficticia/académica **KENGOOLD Trends** (matriz simulada en Loja, Ecuador; diseño y comercialización minorista/mayorista de prendas sostenibles con empaques biodegradables; `18` usuarios internos simulados en 5 áreas y canal e-commerce) y se completó toda la base técnica documental de las **Secciones 1, 2 y 3 (`1.1` a `3.4`)** dentro de [`entregas/entrega-01-fundamentos-y-riesgos/evidencias/`](./entregas/entrega-01-fundamentos-y-riesgos/evidencias/).
+> **Estado actual:** En desarrollo (**Entrega 01 — Completada**). Se definió la organización caso de estudio ficticia/académica **KENGOOLD Trends** (matriz simulada en Loja, Ecuador; diseño y comercialización minorista/mayorista de prendas sostenibles con empaques biodegradables; `18` usuarios internos simulados en 5 áreas y canal e-commerce). Ya están completadas y organizadas las **Secciones 1, 2 y 3 (`1.1` a `3.4`)** en [`evidencias/`](./entregas/entrega-01-fundamentos-y-riesgos/evidencias/), el informe oficial UEA en [`documento/INFORME_AVANCE_01_UEA_KENNETHGUERRERO.pdf`](./entregas/entrega-01-fundamentos-y-riesgos/documento/INFORME_AVANCE_01_UEA_KENNETHGUERRERO.pdf), las 12 diapositivas en [`presentacion/Seguridad Informática — KENGOOLD Trends (Avance 01 - Kenneth Guerrero).pdf`](./entregas/entrega-01-fundamentos-y-riesgos/presentacion/Seguridad%20Inform%C3%A1tica%20%E2%80%94%20KENGOOLD%20Trends%20%28Avance%2001%20-%20Kenneth%20Guerrero%29.pdf), el guion cronometrado (`6:00 min`) en [`guion-video/guion_video_entrega_01.md`](./entregas/entrega-01-fundamentos-y-riesgos/guion-video/guion_video_entrega_01.md) y el enlace institucional al video en OneDrive UEA dentro del [`README.md` de la Entrega 01](./entregas/entrega-01-fundamentos-y-riesgos/README.md).
 >
-> **Pendiente para cerrar la Entrega 01:** Redactar el informe formal en formato UEA (`documento/`), las diapositivas (`presentacion/`), el guion cronometrado (`guion-video/`) y registrar el enlace del video de exposición.
+> **Siguiente etapa:** Entrega 02 — Seguridad para sistemas web (`4.1` – `4.7`).
 
 ### Resumen de Progreso por Fase
 
 | Fase | Descripción | Entrega | Estado |
 | :--- | :--- | :--- | :--- |
 | **Fase 0** | Almacenamiento de guía, análisis integral, hoja de ruta y estructura de entregas | — | Completado |
-| **Fase 1** | Caracterización del entorno organizacional y activos de información (`1.1` – `1.5`) | [Entrega 01](./entregas/entrega-01-fundamentos-y-riesgos/README.md) | En progreso (`evidencias/` completadas; informe y exposición pendientes) |
-| **Fase 2** | Análisis de fundamentos, modelos y estándares de seguridad informática (`2.1` – `2.4`) | [Entrega 01](./entregas/entrega-01-fundamentos-y-riesgos/README.md) | En progreso (`evidencias/` completadas; informe y exposición pendientes) |
-| **Fase 3** | Gestión del riesgo, amenazas y vulnerabilidades (`3.1` – `3.4`) | [Entrega 01](./entregas/entrega-01-fundamentos-y-riesgos/README.md) | En progreso (`evidencias/` completadas; informe y exposición pendientes) |
+| **Fase 1** | Caracterización del entorno organizacional y activos de información (`1.1` – `1.5`) | [Entrega 01](./entregas/entrega-01-fundamentos-y-riesgos/README.md) | Completado |
+| **Fase 2** | Análisis de fundamentos, modelos y estándares de seguridad informática (`2.1` – `2.4`) | [Entrega 01](./entregas/entrega-01-fundamentos-y-riesgos/README.md) | Completado |
+| **Fase 3** | Gestión del riesgo, amenazas y vulnerabilidades (`3.1` – `3.4`) | [Entrega 01](./entregas/entrega-01-fundamentos-y-riesgos/README.md) | Completado |
 | **Fase 4** | Seguridad para sistemas web | [Entrega 02](./entregas/entrega-02-seguridad-web/README.md) | Pendiente |
 | **Fase 5** | Seguridad en bases de datos | [Entrega 03](./entregas/entrega-03-seguridad-bases-de-datos/README.md) | Pendiente |
 | **Fase 6** | Seguridad en redes LAN e inalámbricas | [Entrega 04](./entregas/entrega-04-redes-y-propuesta-final/README.md) | Pendiente |
@@ -51,9 +51,12 @@ El desarrollo de la práctica se organiza en **4 entregas parciales, incremental
 │   ├── README.md                                   # Metodología incremental y acumulativa
 │   ├── entrega-01-fundamentos-y-riesgos/           # Fases 1, 2 y 3 (1.1 - 3.4)
 │   │   ├── README.md
-│   │   ├── documento/.gitkeep
-│   │   ├── presentacion/.gitkeep
-│   │   ├── guion-video/.gitkeep
+│   │   ├── documento/
+│   │   │   └── INFORME_AVANCE_01_UEA_KENNETHGUERRERO.pdf
+│   │   ├── presentacion/
+│   │   │   └── Seguridad Informática — KENGOOLD Trends (Avance 01 - Kenneth Guerrero).pdf
+│   │   ├── guion-video/
+│   │   │   └── guion_video_entrega_01.md
 │   │   └── evidencias/
 │   │       ├── 01_contexto_organizacional_kengoold_trends.md
 │   │       ├── 02_inventario_y_clasificacion_activos_cid.md
@@ -62,15 +65,21 @@ El desarrollo de la práctica se organiza en **4 entregas parciales, incremental
 │   │       └── 05_registro_procedencia_datos.md
 │   ├── entrega-02-seguridad-web/                   # Acumulado + Fase 4 (OWASP / Web)
 │   │   ├── README.md
-│   │   ├── documento/.gitkeep
-│   │   ├── presentacion/.gitkeep
-│   │   ├── guion-video/.gitkeep
+│   │   ├── documento/
+│   │   │   └── INFORME_AVANCE_01_UEA_KENNETHGUERRERO.pdf
+│   │   ├── presentacion/
+│   │   │   └── Seguridad Informática — KENGOOLD Trends (Avance 01 - Kenneth Guerrero).pdf
+│   │   ├── guion-video/
+│   │   │   └── guion_video_entrega_01.md
 │   │   └── evidencias/.gitkeep
 │   ├── entrega-03-seguridad-bases-de-datos/        # Acumulado + Fase 5 (SGBD / SQLi)
 │   │   ├── README.md
-│   │   ├── documento/.gitkeep
-│   │   ├── presentacion/.gitkeep
-│   │   ├── guion-video/.gitkeep
+│   │   ├── documento/
+│   │   │   └── INFORME_AVANCE_01_UEA_KENNETHGUERRERO.pdf
+│   │   ├── presentacion/
+│   │   │   └── Seguridad Informática — KENGOOLD Trends (Avance 01 - Kenneth Guerrero).pdf
+│   │   ├── guion-video/
+│   │   │   └── guion_video_entrega_01.md
 │   │   └── evidencias/.gitkeep
 │   └── entrega-04-redes-y-propuesta-final/         # Acumulado + Fases 6, 7, 8 y 9 (Cierre)
 │       ├── README.md
@@ -90,7 +99,7 @@ El desarrollo de la práctica se organiza en **4 entregas parciales, incremental
 
 | Entrega | Bloque temático (incremental y acumulativo) | Secciones de la guía | Estado |
 | :--- | :--- | :--- | :--- |
-| [Entrega 01](./entregas/entrega-01-fundamentos-y-riesgos/README.md) | Fundamentos, activos, estándares y gestión de riesgos | Fases 1, 2 y 3 (`1.1` – `3.4`) | En progreso (`evidencias/` listas; informe y exposición pendientes) |
+| [Entrega 01](./entregas/entrega-01-fundamentos-y-riesgos/README.md) | Fundamentos, activos, estándares y gestión de riesgos | Fases 1, 2 y 3 (`1.1` – `3.4`) | Completado |
 | [Entrega 02](./entregas/entrega-02-seguridad-web/README.md) | Acumulado + Seguridad para sistemas web (OWASP) | Fase 4 (`4.1` – `4.7`) | Pendiente |
 | [Entrega 03](./entregas/entrega-03-seguridad-bases-de-datos/README.md) | Acumulado + Seguridad en bases de datos (SGBD / SQLi) | Fase 5 (`5.1` – `5.6`) | Pendiente |
 | [Entrega 04](./entregas/entrega-04-redes-y-propuesta-final/README.md) | Acumulado + Redes LAN/Wi-Fi, tráfico, propuesta integral y cierre | Fases 6, 7, 8 y 9 (`6.1` – `9.3`) | Pendiente |

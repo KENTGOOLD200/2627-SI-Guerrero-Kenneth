@@ -2,7 +2,7 @@
 
 > God node · 19 connections · `guia/Guia_Practicas_01_Seguridad_Informatica.pdf`
 
-**Community:** [Fundamentos, Estándares ISO/NIST/CIS y Controles](Fundamentos,_Estándares_ISO-NIST-CIS_y_Controles.md)
+**Community:** [Entrega 03: Seguridad en Bases de Datos](Entrega_03-_Seguridad_en_Bases_de_Datos.md)
 
 ## Connections by Relation
 

@@ -12,7 +12,7 @@
 
 ## Relationships
 
-- [Metodología y Plan de Entregas](Metodología_y_Plan_de_Entregas.md) (1 shared connections)
+- [01_contexto_organizacional_kengoold_trends.md](01_contexto_organizacional_kengoold_trends.md.md) (1 shared connections)
 
 ## Source Files
 

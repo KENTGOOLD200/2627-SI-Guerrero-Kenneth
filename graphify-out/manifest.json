@@ -1,15 +1,15 @@
 {
   "README.md": {
-    "mtime": 1797645638.6423614,
-    "seen": 1797645680.4064136,
-    "ast_hash": "2c6f44589b0c528ad3dcb699ae4f84ce",
-    "semantic_hash": "2c6f44589b0c528ad3dcb699ae4f84ce"
+    "mtime": 1797656484.5502813,
+    "seen": 1797656585.1415155,
+    "ast_hash": "0a71da29ad0e2b394d7604793563239c",
+    "semantic_hash": "0a71da29ad0e2b394d7604793563239c"
   },
   "entregas/entrega-01-fundamentos-y-riesgos/README.md": {
-    "mtime": 1797642715.3486226,
-    "seen": 1797642757.517927,
-    "ast_hash": "45d4c42f5ab5eb1f6db4a2de8e91f45f",
-    "semantic_hash": "45d4c42f5ab5eb1f6db4a2de8e91f45f"
+    "mtime": 1797656485.4004135,
+    "seen": 1797656585.1415293,
+    "ast_hash": "156b309b9e452e25082824ee4f22ee50",
+    "semantic_hash": "156b309b9e452e25082824ee4f22ee50"
   },
   "entregas/entrega-02-seguridad-web/README.md": {
     "mtime": 1797141964.4366157,
@@ -36,10 +36,10 @@
     "semantic_hash": "081ae94609386aaec2832a2e6e002f77"
   },
   "entregas/README.md": {
-    "mtime": 1797486045.9007378,
-    "seen": 1797486193.4723792,
-    "ast_hash": "51b3d29cca6a3766f50a6ff85e55a1cb",
-    "semantic_hash": "51b3d29cca6a3766f50a6ff85e55a1cb"
+    "mtime": 1797655035.1930954,
+    "seen": 1797655283.0059607,
+    "ast_hash": "358beaa40b2e7634d5b2f7eb55692fd1",
+    "semantic_hash": "358beaa40b2e7634d5b2f7eb55692fd1"
   },
   "entregas/entrega-01-fundamentos-y-riesgos/evidencias/01_contexto_organizacional_kengoold_trends.md": {
     "mtime": 1797485970.9882002,
@@ -76,5 +76,23 @@
     "seen": 1797645680.4064543,
     "ast_hash": "ff0d5cf4321f5b703fb9d5ae6434abc7",
     "semantic_hash": "ff0d5cf4321f5b703fb9d5ae6434abc7"
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/guion-video/guion_video_entrega_01.md": {
+    "mtime": 1797656486.247877,
+    "seen": 1797656585.1415362,
+    "ast_hash": "666a4bf2367feea641f8df382716b84a",
+    "semantic_hash": "666a4bf2367feea641f8df382716b84a"
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/documento/INFORME_AVANCE_01_UEA_KENNETHGUERRERO.pdf": {
+    "mtime": 1797654255.0,
+    "seen": 1797656585.1415422,
+    "ast_hash": "7bb574df09a514046f51e94e0ae9c083",
+    "semantic_hash": "7bb574df09a514046f51e94e0ae9c083"
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/presentacion/Seguridad Inform\u00e1tica \u2014 KENGOOLD Trends (Avance 01 - Kenneth Guerrero).pdf": {
+    "mtime": 1797653009.3412325,
+    "seen": 1797656585.1415489,
+    "ast_hash": "e899084b09eda07f48a3b6c9e984bc6b",
+    "semantic_hash": "e899084b09eda07f48a3b6c9e984bc6b"
   }
 }
