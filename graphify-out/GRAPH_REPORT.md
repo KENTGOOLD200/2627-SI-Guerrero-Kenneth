@@ -1,7 +1,7 @@
 # Graph Report - 2627-SI-Guerrero-Kenneth  (2026-12-18)
 
 ## Corpus Check
-- 13 files · ~21,609 words
+- 13 files · ~21,601 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
@@ -26,8 +26,8 @@
 ## God Nodes (most connected - your core abstractions)
 1. `Guía de Prácticas #01 (UEA-L-UFPTI-015)` - 19 edges
 2. `Hoja de Ruta Completa (Fases 1 a 9)` - 10 edges
-3. `Desarrollo Detallado de la Sección 1.2` - 9 edges
-4. `2627-SI-Guerrero-Kenneth` - 9 edges
+3. `2627-SI-Guerrero-Kenneth` - 9 edges
+4. `Desarrollo Detallado de la Sección 1.2` - 9 edges
 5. `Bloque 1: Fundamentos, Activos y Riesgos (Fases 1-3)` - 8 edges
 6. `Inventario de 15 activos (ACT-01 a ACT-15) en 9 categorías CID` - 8 edges
 7. `Matriz de riesgos 5×5 (R-01 a R-15: 3 Críticos, 6 Altos, 5 Moderados, 1 Bajo) y mapa de calor` - 7 edges
@@ -48,8 +48,8 @@
   entregas/entrega-04-redes-y-propuesta-final/README.md → guia/Guia_Practicas_01_Seguridad_Informatica.pdf
 
 ## Hyperedges (group relationships)
-- **Capas de defensa en profundidad (Organización, Web, BD, LAN/Wi-Fi)** — guia_guia_practicas_01_seguridad_informatica_iso_iec_27001_27002, guia_guia_practicas_01_seguridad_informatica_owasp_seguridad_web, guia_guia_practicas_01_seguridad_informatica_control_acceso_y_sqli_bd, guia_guia_practicas_01_seguridad_informatica_seguridad_lan_vlan_acl, guia_guia_practicas_01_seguridad_informatica_seguridad_wifi_wpa2_wpa3 [INFERRED 0.85]
 - **Cadena documental completa de Entrega 01 (Contexto -> Activos CID -> Diagrama -> Controles y Riesgos -> Procedencia)** — ev01_kengoold_trends_organizacion, ev02_inventario_15_activos_cid, ev03_diagrama_entorno_inicial, assets_diagrama_entorno_inicial_jpg, ev04_matriz_riesgos_5x5_15_riesgos, ev05_registro_procedencia_etiquetas [EXTRACTED 1.00]
+- **Capas de defensa en profundidad (Organización, Web, BD, LAN/Wi-Fi)** — guia_guia_practicas_01_seguridad_informatica_iso_iec_27001_27002, guia_guia_practicas_01_seguridad_informatica_owasp_seguridad_web, guia_guia_practicas_01_seguridad_informatica_control_acceso_y_sqli_bd, guia_guia_practicas_01_seguridad_informatica_seguridad_lan_vlan_acl, guia_guia_practicas_01_seguridad_informatica_seguridad_wifi_wpa2_wpa3 [INFERRED 0.85]
 
 ## Communities (12 total, 0 thin omitted)
 
