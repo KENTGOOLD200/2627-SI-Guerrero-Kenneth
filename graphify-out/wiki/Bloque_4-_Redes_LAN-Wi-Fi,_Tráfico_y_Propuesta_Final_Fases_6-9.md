@@ -2,7 +2,7 @@
 
 > God node · 6 connections · `entregas/entrega-04-redes-y-propuesta-final/README.md`
 
-**Community:** [Caso KENGOOLD Trends y Bloques](Caso_KENGOOLD_Trends_y_Bloques.md)
+**Community:** [Diagrama Tecnológico Inicial y Brechas](Diagrama_Tecnológico_Inicial_y_Brechas.md)
 
 ## Connections by Relation
 

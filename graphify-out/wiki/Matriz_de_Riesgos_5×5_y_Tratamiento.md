@@ -1,4 +1,4 @@
-# Sección 3: Riesgos y Matriz 5×5
+# Matriz de Riesgos 5×5 y Tratamiento
 
 > 12 nodes
 
@@ -19,7 +19,7 @@
 
 ## Relationships
 
-- [Sección 2: Fundamentos y Controles](Sección_2-_Fundamentos_y_Controles.md) (1 shared connections)
+- [1.1. Aplicación de los](1.1._Aplicación_de_los.md) (1 shared connections)
 
 ## Source Files
 

@@ -8,11 +8,11 @@
 
 ### contains
 - 05_registro_procedencia_datos.md `EXTRACTED`
+- Convención de Etiquetas `EXTRACTED`
 - 1. Datos Públicos Verificados (`🟢`) `EXTRACTED`
 - 2. Datos Generados (`🟣`) `EXTRACTED`
 - 3. Juicios del Analista (`⚪`) `EXTRACTED`
 - 4. Reglas Aplicadas para la Generación de Datos Ficticios `EXTRACTED`
-- Convención de Etiquetas `EXTRACTED`
 
 ---
 

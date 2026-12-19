@@ -12,8 +12,7 @@
 | :--- | :---: | :--- | :---: |
 | [`evidencias/01_contexto_organizacional_kengoold_trends.md`](./evidencias/01_contexto_organizacional_kengoold_trends.md) | `1.1`, `1.2` | Caracterización de **KENGOOLD Trends** (`18` usuarios internos en 5 áreas, `~1.200` minoristas, `~35` mayoristas, servicios, sistemas, conectividad inicial y necesidades de protección). | Completado |
 | [`evidencias/02_inventario_y_clasificacion_activos_cid.md`](./evidencias/02_inventario_y_clasificacion_activos_cid.md) | `1.3`, `1.4` | Inventario de **15 activos (`ACT-01` a `ACT-15`)** en las 9 categorías obligatorias con valoración CID (`1–3`): 7 Críticos, 6 Altos, 1 Medio y 1 Bajo. | Completado |
-| [`evidencias/03_diagrama_general_entorno_inicial.md`](./evidencias/03_diagrama_general_entorno_inicial.md) | `1.5` | Diagrama general inicial en Mermaid (4 zonas), mapeo a `ACT-01`–`ACT-15`, controles existentes vs. ausentes, leyenda de procedencia y advertencia *"modelo académico, no representa la red real"*. | Completado |
-| [`evidencias/diagrama_entorno_inicial_kengoold_trends.drawio`](./evidencias/diagrama_entorno_inicial_kengoold_trends.drawio) | `1.5` | Versión editable en Draw.io / diagrams.net del entorno tecnológico inicial de KENGOOLD Trends con alto contraste y leyenda completa. | Completado |
+| [`evidencias/03_diagrama_general_entorno_inicial.md`](./evidencias/03_diagrama_general_entorno_inicial.md) | `1.5` | Diagrama general inicial (imagen en `assets/`, 4 zonas), mapeo a `ACT-01`–`ACT-15`, controles existentes vs. ausentes, leyenda de procedencia y advertencia *"modelo académico, no representa la red real"*. | Completado |
 | [`evidencias/04_tablas_controles_y_matriz_riesgos.md`](./evidencias/04_tablas_controles_y_matriz_riesgos.md) | `2.1`–`2.4`, `3.1`–`3.4` | 8 conceptos aplicados, mapeo verificado a ISO/IEC 27001/27002:2022, NIST CSF 2.0 y CIS v8 IG1, 10 medidas físicas/lógicas, tabla relacional de 15 activos, justificación de controles, 11 amenazas, 7 perfiles de atacantes, matriz 5×5 de **15 riesgos (`R-01` a `R-15`)**, mapa de calor y hoja de ruta en 3 horizontes (`0–30 d`, `1–3 m`, `3–6 m`). | Completado |
 | [`evidencias/05_registro_procedencia_datos.md`](./evidencias/05_registro_procedencia_datos.md) | Transversal (`1`–`3`) | Registro de procedencia (`🟢` público verificado, `🟣` generado, `🟢🟣` mixto, `⚪` juicio del analista) y 5 reglas aplicadas para generación de datos ficticios. | Completado |
 
@@ -28,7 +27,7 @@ Esta primera entrega parcial e incremental abarca las **Fases 1, 2 y 3** de la G
 - [x] **1.2.** Descripción del contexto general de la organización (nombre, actividad principal, usuarios, áreas/departamentos, servicios tecnológicos, sistemas de información, conectividad interna/externa y necesidades de protección).
 - [x] **1.3.** Identificación de los principales activos de información (`ACT-01` a `ACT-15` en las 9 categorías).
 - [x] **1.4.** Clasificación de activos según importancia organizacional bajo criterios de confidencialidad, integridad y disponibilidad (CID).
-- [x] **1.5.** Diagrama general del entorno tecnológico en Mermaid y `.drawio`.
+- [x] **1.5.** Diagrama general del entorno tecnológico (imagen incrustada desde `assets/`).
 
 ### Fase 2: Análisis de fundamentos, modelos y estándares de seguridad informática (`2.1` – `2.4`)
 - [x] **2.1.** Descripción de los 8 conceptos básicos aplicados al escenario.
@@ -48,7 +47,7 @@ Esta primera entrega parcial e incremental abarca las **Fases 1, 2 y 3** de la G
 
 | Subcarpeta | Propósito y contenido | Estado actual |
 | :--- | :--- | :---: |
-| [`evidencias/`](./evidencias/) | Contexto organizacional, inventario CID, diagrama general (Mermaid + `.drawio`), tablas de controles, matriz de riesgos 5×5 y registro de procedencia. | Completado (6 archivos) |
+| [`evidencias/`](./evidencias/) | Contexto organizacional, inventario CID, diagrama general (imagen en `assets/`), tablas de controles, matriz de riesgos 5×5 y registro de procedencia. | Completado (5 archivos) |
 | [`documento/`](./documento/) | Informe de avance en formato oficial UEA (con citas $\le 5$ años en formato APA 7ma. ed.). | Pendiente |
 | [`presentacion/`](./presentacion/) | Diapositivas de apoyo para exponer el escenario, activos, estándares y matriz de riesgos priorizada. | Pendiente |
 | [`guion-video/`](./guion-video/) | Guion cronometrado para grabar la exposición en video (5 a 7 minutos) y enlace de acceso para el docente. | Pendiente |

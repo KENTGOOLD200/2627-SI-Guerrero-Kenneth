@@ -43,6 +43,8 @@ El desarrollo de la práctica se organiza en **4 entregas parciales, incremental
 ├── .gitattributes                                  # Merge driver automático para graph.json
 ├── .gitignore                                      # Ignora cachés locales y archivos temporales
 ├── README.md                                       # Análisis completo de la guía y mapa general
+├── assets/                                         # Recursos gráficos del proyecto
+│   └── diagrama_entorno_inicial_kengoold_trends.jpg
 ├── guia/
 │   └── Guia_Practicas_01_Seguridad_Informatica.pdf # Guía oficial UEA
 ├── entregas/
@@ -56,7 +58,6 @@ El desarrollo de la práctica se organiza en **4 entregas parciales, incremental
 │   │       ├── 01_contexto_organizacional_kengoold_trends.md
 │   │       ├── 02_inventario_y_clasificacion_activos_cid.md
 │   │       ├── 03_diagrama_general_entorno_inicial.md
-│   │       ├── diagrama_entorno_inicial_kengoold_trends.drawio
 │   │       ├── 04_tablas_controles_y_matriz_riesgos.md
 │   │       └── 05_registro_procedencia_datos.md
 │   ├── entrega-02-seguridad-web/                   # Acumulado + Fase 4 (OWASP / Web)
@@ -163,7 +164,7 @@ Desarrollar la Guía de Prácticas #01 tributando al aprendizaje integral de la 
   - Dispositivos móviles.
   - Servicios en la nube (si aplica).
 - [x] **1.4. Clasificar los activos según su importancia** para la organización, considerando criterios de **confidencialidad, integridad y disponibilidad** ([`02_inventario_y_clasificacion_activos_cid.md`](./entregas/entrega-01-fundamentos-y-riesgos/evidencias/02_inventario_y_clasificacion_activos_cid.md)).
-- [x] **1.5. Elaborar un diagrama general del entorno tecnológico** en Mermaid y Draw.io ([`03_diagrama_general_entorno_inicial.md`](./entregas/entrega-01-fundamentos-y-riesgos/evidencias/03_diagrama_general_entorno_inicial.md) y [`diagrama_entorno_inicial_kengoold_trends.drawio`](./entregas/entrega-01-fundamentos-y-riesgos/evidencias/diagrama_entorno_inicial_kengoold_trends.drawio)).
+- [x] **1.5. Elaborar un diagrama general del entorno tecnológico** ([`03_diagrama_general_entorno_inicial.md`](./entregas/entrega-01-fundamentos-y-riesgos/evidencias/03_diagrama_general_entorno_inicial.md) e imagen en [`assets/diagrama_entorno_inicial_kengoold_trends.jpg`](./assets/diagrama_entorno_inicial_kengoold_trends.jpg)).
 
 ### Fase 2: Análisis de fundamentos, modelos y estándares de seguridad informática
 - [x] **2.1. Describir los conceptos básicos de seguridad informática** aplicados al escenario seleccionado ([`04_tablas_controles_y_matriz_riesgos.md`](./entregas/entrega-01-fundamentos-y-riesgos/evidencias/04_tablas_controles_y_matriz_riesgos.md)):

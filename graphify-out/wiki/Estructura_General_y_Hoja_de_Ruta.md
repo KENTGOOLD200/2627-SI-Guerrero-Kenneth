@@ -20,8 +20,8 @@
 
 ## Relationships
 
-- [Referencias Cruzadas de Evidencias](Referencias_Cruzadas_de_Evidencias.md) (1 shared connections)
-- [Entrega 04: Redes LAN/Wi-Fi y Tráfico](Entrega_04-_Redes_LAN-Wi-Fi_y_Tráfico.md) (1 shared connections)
+- [Metodología y Plan de Entregas](Metodología_y_Plan_de_Entregas.md) (1 shared connections)
+- [Fundamentos, Estándares ISO/NIST/CIS y Controles](Fundamentos,_Estándares_ISO-NIST-CIS_y_Controles.md) (1 shared connections)
 
 ## Source Files
 

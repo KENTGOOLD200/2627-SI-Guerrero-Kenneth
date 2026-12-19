@@ -1,4 +1,4 @@
-# Sección 1.5: Diagrama Inicial y Brechas
+# Correspondencia entre Componentes del
 
 > 5 nodes
 
@@ -6,13 +6,13 @@
 
 - **Diagrama General del Entorno Tecnológico Inicial — KENGOOLD Trends (Sección 1.5)** (5 connections) — `entregas/entrega-01-fundamentos-y-riesgos/evidencias/03_diagrama_general_entorno_inicial.md`
 - **Correspondencia entre Componentes del Diagrama y los 15 Activos (Sección 1.3) `🟣`** (1 connections) — `entregas/entrega-01-fundamentos-y-riesgos/evidencias/03_diagrama_general_entorno_inicial.md`
-- **Diagrama General del Entorno Tecnológico Inicial (Mermaid) `🟣` / `⚪`** (1 connections) — `entregas/entrega-01-fundamentos-y-riesgos/evidencias/03_diagrama_general_entorno_inicial.md`
+- **Diagrama General del Entorno Tecnológico Inicial `🟣` / `⚪`** (1 connections) — `entregas/entrega-01-fundamentos-y-riesgos/evidencias/03_diagrama_general_entorno_inicial.md`
 - **Leyenda de Procedencia de Datos** (1 connections) — `entregas/entrega-01-fundamentos-y-riesgos/evidencias/03_diagrama_general_entorno_inicial.md`
 - **Resumen de Controles Existentes vs. Controles Ausentes (`⚪`)** (1 connections) — `entregas/entrega-01-fundamentos-y-riesgos/evidencias/03_diagrama_general_entorno_inicial.md`
 
 ## Relationships
 
-- [Referencias Cruzadas de Evidencias](Referencias_Cruzadas_de_Evidencias.md) (1 shared connections)
+- [Metodología y Plan de Entregas](Metodología_y_Plan_de_Entregas.md) (1 shared connections)
 
 ## Source Files
 

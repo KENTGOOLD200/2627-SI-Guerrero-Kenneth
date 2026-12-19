@@ -2,7 +2,7 @@
 
 > God node · 7 connections · `entregas/entrega-01-fundamentos-y-riesgos/evidencias/04_tablas_controles_y_matriz_riesgos.md`
 
-**Community:** [Caso KENGOOLD Trends y Bloques](Caso_KENGOOLD_Trends_y_Bloques.md)
+**Community:** [Diagrama Tecnológico Inicial y Brechas](Diagrama_Tecnológico_Inicial_y_Brechas.md)
 
 ## Connections by Relation
 

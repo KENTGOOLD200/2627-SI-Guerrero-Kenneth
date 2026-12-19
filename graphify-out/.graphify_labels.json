@@ -1,15 +1,14 @@
 {
-  "0": "Entrega 04: Redes LAN/Wi-Fi y Tráfico",
-  "1": "Caso KENGOOLD Trends y Bloques",
-  "2": "Estándares ISO/NIST/CIS y Metodología",
-  "3": "Entregas 02 y 03: Web y Bases de Datos",
+  "0": "Fundamentos, Estándares ISO/NIST/CIS y Controles",
+  "1": "Diagrama Tecnológico Inicial y Brechas",
+  "2": "Metodología y Plan de Entregas",
+  "3": "Entrega 03: Seguridad en Bases de Datos",
   "4": "Estructura General y Hoja de Ruta",
-  "5": "Sección 1.2: Contexto Organizacional",
-  "6": "Sección 3: Riesgos y Matriz 5×5",
-  "7": "Sección 2: Fundamentos y Controles",
-  "8": "Secciones 1.3–1.4: Activos y CID",
-  "9": "Referencias Cruzadas de Evidencias",
-  "10": "Índice y Alcance de Entrega 01",
-  "11": "Procedencia y Trazabilidad de Datos",
-  "12": "Sección 1.5: Diagrama Inicial y Brechas"
+  "5": "Contexto Organizacional KENGOOLD Trends",
+  "6": "Matriz de Riesgos 5×5 y Tratamiento",
+  "7": "1.1. Aplicación de los",
+  "8": "Inventario y Clasificación CID de Activos",
+  "9": "Entrega 01: Fundamentos y",
+  "10": "Procedencia y Trazabilidad de Datos",
+  "11": "Correspondencia entre Componentes del"
 }

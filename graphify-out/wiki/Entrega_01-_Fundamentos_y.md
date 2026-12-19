@@ -1,4 +1,4 @@
-# Índice y Alcance de Entrega 01
+# Entrega 01: Fundamentos y
 
 > 7 nodes
 
@@ -14,7 +14,7 @@
 
 ## Relationships
 
-- [Referencias Cruzadas de Evidencias](Referencias_Cruzadas_de_Evidencias.md) (1 shared connections)
+- [Metodología y Plan de Entregas](Metodología_y_Plan_de_Entregas.md) (1 shared connections)
 
 ## Source Files
 

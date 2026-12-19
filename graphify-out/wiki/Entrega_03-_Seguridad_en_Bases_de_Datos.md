@@ -1,4 +1,4 @@
-# Entregas 02 y 03: Web y Bases de Datos
+# Entrega 03: Seguridad en Bases de Datos
 
 > 14 nodes
 
@@ -21,9 +21,9 @@
 
 ## Relationships
 
-- [Estándares ISO/NIST/CIS y Metodología](Estándares_ISO-NIST-CIS_y_Metodología.md) (5 shared connections)
-- [Entrega 04: Redes LAN/Wi-Fi y Tráfico](Entrega_04-_Redes_LAN-Wi-Fi_y_Tráfico.md) (2 shared connections)
-- [Caso KENGOOLD Trends y Bloques](Caso_KENGOOLD_Trends_y_Bloques.md) (1 shared connections)
+- [Fundamentos, Estándares ISO/NIST/CIS y Controles](Fundamentos,_Estándares_ISO-NIST-CIS_y_Controles.md) (5 shared connections)
+- [Metodología y Plan de Entregas](Metodología_y_Plan_de_Entregas.md) (2 shared connections)
+- [Diagrama Tecnológico Inicial y Brechas](Diagrama_Tecnológico_Inicial_y_Brechas.md) (1 shared connections)
 
 ## Source Files
 

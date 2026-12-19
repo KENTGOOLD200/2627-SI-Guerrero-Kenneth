@@ -1,15 +1,15 @@
 {
   "README.md": {
-    "mtime": 1797486044.643093,
-    "seen": 1797486193.4723701,
-    "ast_hash": "2c608302a6405fa602784db947fdb0d4",
-    "semantic_hash": "2c608302a6405fa602784db947fdb0d4"
+    "mtime": 1797645638.6423614,
+    "seen": 1797645680.4064136,
+    "ast_hash": "2c6f44589b0c528ad3dcb699ae4f84ce",
+    "semantic_hash": "2c6f44589b0c528ad3dcb699ae4f84ce"
   },
   "entregas/entrega-01-fundamentos-y-riesgos/README.md": {
-    "mtime": 1797486045.2316813,
-    "seen": 1797486193.4723837,
-    "ast_hash": "a38b413af4c64e1f2c2e7274b71bdf3c",
-    "semantic_hash": "a38b413af4c64e1f2c2e7274b71bdf3c"
+    "mtime": 1797642715.3486226,
+    "seen": 1797642757.517927,
+    "ast_hash": "45d4c42f5ab5eb1f6db4a2de8e91f45f",
+    "semantic_hash": "45d4c42f5ab5eb1f6db4a2de8e91f45f"
   },
   "entregas/entrega-02-seguridad-web/README.md": {
     "mtime": 1797141964.4366157,
@@ -54,10 +54,10 @@
     "semantic_hash": "c082c8aa740b07b07b2b36e81a267d37"
   },
   "entregas/entrega-01-fundamentos-y-riesgos/evidencias/03_diagrama_general_entorno_inicial.md": {
-    "mtime": 1797475478.2326612,
-    "seen": 1797486193.4723918,
-    "ast_hash": "d980228c4dee523f8c1d43ee4f1a97d0",
-    "semantic_hash": "d980228c4dee523f8c1d43ee4f1a97d0"
+    "mtime": 1797645639.3594882,
+    "seen": 1797645680.4064405,
+    "ast_hash": "02e8e606364e3e10f83cf842d2e8f5d6",
+    "semantic_hash": "02e8e606364e3e10f83cf842d2e8f5d6"
   },
   "entregas/entrega-01-fundamentos-y-riesgos/evidencias/04_tablas_controles_y_matriz_riesgos.md": {
     "mtime": 1797485113.0634217,
@@ -66,9 +66,15 @@
     "semantic_hash": "442686584a3d166a735221f8f1cf3e83"
   },
   "entregas/entrega-01-fundamentos-y-riesgos/evidencias/05_registro_procedencia_datos.md": {
-    "mtime": 1797485972.450827,
-    "seen": 1797486193.4723961,
-    "ast_hash": "cbebccbb46eedf96066d1ccb7e728b1e",
-    "semantic_hash": "cbebccbb46eedf96066d1ccb7e728b1e"
+    "mtime": 1797645640.1790867,
+    "seen": 1797645680.4064481,
+    "ast_hash": "3e4245f12961928513e7895d5f782e04",
+    "semantic_hash": "3e4245f12961928513e7895d5f782e04"
+  },
+  "assets/diagrama_entorno_inicial_kengoold_trends.jpg": {
+    "mtime": 1797645066.3690464,
+    "seen": 1797645680.4064543,
+    "ast_hash": "ff0d5cf4321f5b703fb9d5ae6434abc7",
+    "semantic_hash": "ff0d5cf4321f5b703fb9d5ae6434abc7"
   }
 }
